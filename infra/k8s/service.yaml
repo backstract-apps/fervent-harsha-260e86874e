@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fervent-harsha-260e86874e-srv
+spec:
+  selector:
+    app: fervent-harsha-260e86874e
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
